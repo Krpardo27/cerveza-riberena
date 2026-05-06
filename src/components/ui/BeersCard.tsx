@@ -20,7 +20,9 @@ export default function BeersCard({ prod }: Props) {
       transition={{ duration: 0.25 }}
       className="group bg-white border border-zinc-100 rounded-2xl overflow-hidden flex flex-col shadow-sm hover:shadow-lg transition"
     >
+      <h1>prueba</h1>
       {/* IMAGE */}
+
       <div className="relative h-64 bg-zinc-50 flex items-center justify-center overflow-hidden">
         <Image
           src={prod.image}
